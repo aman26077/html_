@@ -1,0 +1,16 @@
+/* # used for id
+   . used for class
+*/
+
+.red{
+    color: red;
+
+}
+
+.bg-yellow{
+    background-color: yellow;
+}
+
+#seconddiv{
+    background-color: pink;
+}
